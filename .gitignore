@@ -1,0 +1,9 @@
+# Database (rebuilt by 01_Data_Setup.ipynb)
+*.db
+
+# Jupyter and VS Code housekeeping files
+.ipynb_checkpoints/
+.vscode/
+
+# Raw data (download from UCI; see README)
+online_retail_II.xlsx
